@@ -28,16 +28,12 @@ No IBM Quantum account is needed, and no hardware jobs are submitted.
 ```
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   ├── 01_GHZ_states.ipynb                       Fig. 2, Fig. 7(a), Fig. 8(b)
-│   ├── 02_magic_witness.ipynb                    Fig. 3
-│   ├── 03_dual_unitary_brickwork.ipynb           Fig. 4(a)-(c), Fig. 7(b), Fig. 8(c)
-│   ├── 04_XXZ_brickwork.ipynb                    Fig. 4(d)-(f), Fig. 7(c), Fig. 8(d)
-│   ├── 05_shot_complexity.ipynb                  Fig. 5 (Appendix A)
-│   ├── 06_noise_random_stabilizer_states.ipynb   Fig. 6 (Appendix B)
-│   └── *.py                                      the same notebooks as plain Python (Jupytext percent format)
-├── results/                                      CSV files written by the notebooks
-└── figures/                                      PDF figures written by the notebooks
+├── 01_GHZ_states.ipynb                       Fig. 2, Fig. 7(a), Fig. 8(b)
+├── 02_magic_witness.ipynb                    Fig. 3
+├── 03_dual_unitary_brickwork.ipynb           Fig. 4(a)-(c), Fig. 7(b), Fig. 8(c)
+├── 04_XXZ_brickwork.ipynb                    Fig. 4(d)-(f), Fig. 7(c), Fig. 8(d)
+├── 05_shot_complexity.ipynb                  Fig. 5 (Appendix A)
+├── 06_noise_random_stabilizer_states.ipynb   Fig. 6 (Appendix B)
 ```
 
 Every notebook is independent and follows the same order: parameters → target circuit → algorithm and
@@ -66,7 +62,7 @@ jupyter lab notebooks/
 ```
 
 Tested with Python 3.13, Qiskit 2.6.2, Qiskit Aer 0.18.2 and qiskit-ibm-runtime 0.52.1 (used only for
-`FakeAachen`). The notebooks write to `../results` and `../figures`, so run them from the `notebooks/` folder.
+`FakeAachen`).
 
 ## Simulation modes
 
