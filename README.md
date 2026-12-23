@@ -150,7 +150,7 @@ If you use this code, please cite the paper:
   title   = {Fast Entanglement Spectroscopy Algorithm for Quantum Computers},
   author  = {Mafi, Yousef and Moghaddam, Ali G. and Ojanen, Teemu},
   year    = {2026},
-  note    = {arXiv:XXXX.XXXXX}
+  note    = {arXiv:2612.36851}
 }
 ```
 
