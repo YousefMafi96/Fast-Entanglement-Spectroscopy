@@ -1,0 +1,10 @@
+# Tested with Python 3.13
+qiskit==2.6.2
+qiskit-aer==0.18.2
+qiskit-ibm-runtime==0.52.1   # only for the FakeAachen backend (no IBM account needed)
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+networkx>=3.2
+pylatexenc                   # circuit drawings with draw("mpl")
+jupyter
